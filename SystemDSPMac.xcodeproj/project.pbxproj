@@ -1,0 +1,573 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000010000000000000001 /* SystemDSPApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000010000000000000001 /* SystemDSPApp.swift */; };
+		A10000020000000000000001 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000020000000000000001 /* AppState.swift */; };
+		A10000030000000000000001 /* MenuBarPopoverView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000030000000000000001 /* MenuBarPopoverView.swift */; };
+		A10000050000000000000001 /* BufferAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000070000000000000001 /* BufferAdapter.swift */; };
+		A10000060000000000000001 /* ProcessTapEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000080000000000000001 /* ProcessTapEngine.swift */; };
+		A10000070000000000000001 /* TCCProbe.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000090000000000000001 /* TCCProbe.swift */; };
+		A10000080000000000000001 /* DeviceMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000A0000000000000001 /* DeviceMonitor.swift */; };
+		A10000090000000000000001 /* PermissionsBannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000B0000000000000001 /* PermissionsBannerView.swift */; };
+		A100000A0000000000000001 /* DSPParameters.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000C0000000000000001 /* DSPParameters.swift */; };
+		A100000B0000000000000001 /* ParametricEQKernel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000D0000000000000001 /* ParametricEQKernel.swift */; };
+		A100000C0000000000000001 /* StereoWidthDSPKernel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000E0000000000000001 /* StereoWidthDSPKernel.swift */; };
+		A100000D0000000000000001 /* PlateReverbKernel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000F0000000000000001 /* PlateReverbKernel.swift */; };
+		A100000E0000000000000001 /* LimiterKernel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000100000000000000001 /* LimiterKernel.swift */; };
+		A100000F0000000000000001 /* DSPChain.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000110000000000000001 /* DSPChain.swift */; };
+		A10000100000000000000001 /* AutoEQParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000120000000000000001 /* AutoEQParser.swift */; };
+		A10000110000000000000001 /* PresetStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000130000000000000001 /* PresetStore.swift */; };
+		A10000120000000000000001 /* DeviceProfileMatcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000140000000000000001 /* DeviceProfileMatcher.swift */; };
+		A10000130000000000000001 /* EQEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000150000000000000001 /* EQEditorView.swift */; };
+		A10000140000000000000001 /* SpatialReverbView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000160000000000000001 /* SpatialReverbView.swift */; };
+		A10000150000000000000001 /* DSPStudioView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000170000000000000001 /* DSPStudioView.swift */; };
+		A10000160000000000000001 /* EditableNumericValue.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000180000000000000001 /* EditableNumericValue.swift */; };
+		A10000170000000000000001 /* CrossfeedKernel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000190000000000000001 /* CrossfeedKernel.swift */; };
+		A20000010000000000000001 /* SystemDSPMacTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000010000000000000001 /* SystemDSPMacTests.swift */; };
+		A20000020000000000000001 /* BufferAdapterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000020000000000000001 /* BufferAdapterTests.swift */; };
+		A20000030000000000000001 /* TCCProbeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000030000000000000001 /* TCCProbeTests.swift */; };
+		A20000040000000000000001 /* DSPChainTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000040000000000000001 /* DSPChainTests.swift */; };
+		A20000050000000000000001 /* AutoEQParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000050000000000000001 /* AutoEQParserTests.swift */; };
+		ACFD8B5330DB8B4D00EFF078 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = ACFD8B5230DB8B4D00EFF078 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		C10000010000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D10000010000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E10000010000000000000001;
+			remoteInfo = SystemDSPMac;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		ACFD8B5230DB8B4D00EFF078 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B00000010000000000000001 /* SystemDSPMac.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SystemDSPMac.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B00000020000000000000001 /* SystemDSPMacTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SystemDSPMacTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		B10000010000000000000001 /* SystemDSPApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemDSPApp.swift; sourceTree = "<group>"; };
+		B10000020000000000000001 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		B10000030000000000000001 /* MenuBarPopoverView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarPopoverView.swift; sourceTree = "<group>"; };
+		B10000050000000000000001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B10000060000000000000001 /* SystemDSPMac.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = SystemDSPMac.entitlements; sourceTree = "<group>"; };
+		B10000070000000000000001 /* BufferAdapter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BufferAdapter.swift; sourceTree = "<group>"; };
+		B10000080000000000000001 /* ProcessTapEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProcessTapEngine.swift; sourceTree = "<group>"; };
+		B10000090000000000000001 /* TCCProbe.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TCCProbe.swift; sourceTree = "<group>"; };
+		B100000A0000000000000001 /* DeviceMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceMonitor.swift; sourceTree = "<group>"; };
+		B100000B0000000000000001 /* PermissionsBannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PermissionsBannerView.swift; sourceTree = "<group>"; };
+		B100000C0000000000000001 /* DSPParameters.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSPParameters.swift; sourceTree = "<group>"; };
+		B100000D0000000000000001 /* ParametricEQKernel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParametricEQKernel.swift; sourceTree = "<group>"; };
+		B100000E0000000000000001 /* StereoWidthDSPKernel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StereoWidthDSPKernel.swift; sourceTree = "<group>"; };
+		B100000F0000000000000001 /* PlateReverbKernel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlateReverbKernel.swift; sourceTree = "<group>"; };
+		B10000100000000000000001 /* LimiterKernel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LimiterKernel.swift; sourceTree = "<group>"; };
+		B10000110000000000000001 /* DSPChain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSPChain.swift; sourceTree = "<group>"; };
+		B10000120000000000000001 /* AutoEQParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AutoEQParser.swift; sourceTree = "<group>"; };
+		B10000130000000000000001 /* PresetStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PresetStore.swift; sourceTree = "<group>"; };
+		B10000140000000000000001 /* DeviceProfileMatcher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceProfileMatcher.swift; sourceTree = "<group>"; };
+		B10000150000000000000001 /* EQEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EQEditorView.swift; sourceTree = "<group>"; };
+		B10000160000000000000001 /* SpatialReverbView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpatialReverbView.swift; sourceTree = "<group>"; };
+		B10000170000000000000001 /* DSPStudioView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSPStudioView.swift; sourceTree = "<group>"; };
+		B10000180000000000000001 /* EditableNumericValue.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditableNumericValue.swift; sourceTree = "<group>"; };
+		B10000190000000000000001 /* CrossfeedKernel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CrossfeedKernel.swift; sourceTree = "<group>"; };
+		B20000010000000000000001 /* SystemDSPMacTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemDSPMacTests.swift; sourceTree = "<group>"; };
+		B20000020000000000000001 /* BufferAdapterTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BufferAdapterTests.swift; sourceTree = "<group>"; };
+		B20000030000000000000001 /* TCCProbeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TCCProbeTests.swift; sourceTree = "<group>"; };
+		B20000040000000000000001 /* DSPChainTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSPChainTests.swift; sourceTree = "<group>"; };
+		B20000050000000000000001 /* AutoEQParserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AutoEQParserTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F10000010000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F20000010000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		G00000010000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				G10000010000000000000001 /* SystemDSPMac */,
+				G20000010000000000000001 /* Tests */,
+				G00000020000000000000001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		G00000020000000000000001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B00000010000000000000001 /* SystemDSPMac.app */,
+				B00000020000000000000001 /* SystemDSPMacTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		G10000010000000000000001 /* SystemDSPMac */ = {
+			isa = PBXGroup;
+			children = (
+				G10000020000000000000001 /* App */,
+				G10000030000000000000001 /* CoreAudio */,
+				G10000040000000000000001 /* DSP */,
+				G10000050000000000000001 /* Storage */,
+				G10000060000000000000001 /* UI */,
+				B10000050000000000000001 /* Info.plist */,
+				B10000060000000000000001 /* SystemDSPMac.entitlements */,
+				ACFD8B5230DB8B4D00EFF078 /* Assets.xcassets */,
+			);
+			path = SystemDSPMac;
+			sourceTree = "<group>";
+		};
+		G10000020000000000000001 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				B10000010000000000000001 /* SystemDSPApp.swift */,
+				B10000020000000000000001 /* AppState.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		G10000030000000000000001 /* CoreAudio */ = {
+			isa = PBXGroup;
+			children = (
+				B10000070000000000000001 /* BufferAdapter.swift */,
+				B10000080000000000000001 /* ProcessTapEngine.swift */,
+				B10000090000000000000001 /* TCCProbe.swift */,
+				B100000A0000000000000001 /* DeviceMonitor.swift */,
+			);
+			path = CoreAudio;
+			sourceTree = "<group>";
+		};
+		G10000040000000000000001 /* DSP */ = {
+			isa = PBXGroup;
+			children = (
+				B100000C0000000000000001 /* DSPParameters.swift */,
+				B100000D0000000000000001 /* ParametricEQKernel.swift */,
+				B100000E0000000000000001 /* StereoWidthDSPKernel.swift */,
+				B10000190000000000000001 /* CrossfeedKernel.swift */,
+				B100000F0000000000000001 /* PlateReverbKernel.swift */,
+				B10000100000000000000001 /* LimiterKernel.swift */,
+				B10000110000000000000001 /* DSPChain.swift */,
+				B10000120000000000000001 /* AutoEQParser.swift */,
+			);
+			path = DSP;
+			sourceTree = "<group>";
+		};
+		G10000050000000000000001 /* Storage */ = {
+			isa = PBXGroup;
+			children = (
+				B10000130000000000000001 /* PresetStore.swift */,
+				B10000140000000000000001 /* DeviceProfileMatcher.swift */,
+			);
+			path = Storage;
+			sourceTree = "<group>";
+		};
+		G10000060000000000000001 /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				B10000030000000000000001 /* MenuBarPopoverView.swift */,
+				B100000B0000000000000001 /* PermissionsBannerView.swift */,
+				B10000150000000000000001 /* EQEditorView.swift */,
+				B10000160000000000000001 /* SpatialReverbView.swift */,
+				B10000170000000000000001 /* DSPStudioView.swift */,
+				B10000180000000000000001 /* EditableNumericValue.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		G20000010000000000000001 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				G20000020000000000000001 /* SystemDSPMacTests */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		G20000020000000000000001 /* SystemDSPMacTests */ = {
+			isa = PBXGroup;
+			children = (
+				B20000010000000000000001 /* SystemDSPMacTests.swift */,
+				B20000020000000000000001 /* BufferAdapterTests.swift */,
+				B20000030000000000000001 /* TCCProbeTests.swift */,
+				B20000040000000000000001 /* DSPChainTests.swift */,
+				B20000050000000000000001 /* AutoEQParserTests.swift */,
+			);
+			path = SystemDSPMacTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E10000010000000000000001 /* SystemDSPMac */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 110000010000000000000001 /* Build configuration list for PBXNativeTarget "SystemDSPMac" */;
+			buildPhases = (
+				210000010000000000000001 /* Sources */,
+				F10000010000000000000001 /* Frameworks */,
+				310000010000000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SystemDSPMac;
+			productName = SystemDSPMac;
+			productReference = B00000010000000000000001 /* SystemDSPMac.app */;
+			productType = "com.apple.product-type.application";
+		};
+		E20000010000000000000001 /* SystemDSPMacTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 120000010000000000000001 /* Build configuration list for PBXNativeTarget "SystemDSPMacTests" */;
+			buildPhases = (
+				220000010000000000000001 /* Sources */,
+				F20000010000000000000001 /* Frameworks */,
+				320000010000000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				410000010000000000000001 /* PBXTargetDependency */,
+			);
+			name = SystemDSPMacTests;
+			productName = SystemDSPMacTests;
+			productReference = B00000020000000000000001 /* SystemDSPMacTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D10000010000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2730;
+				TargetAttributes = {
+					E10000010000000000000001 = {
+						CreatedOnToolsVersion = 26.0;
+					};
+					E20000010000000000000001 = {
+						CreatedOnToolsVersion = 26.0;
+						TestTargetID = E10000010000000000000001;
+					};
+				};
+			};
+			buildConfigurationList = 100000010000000000000001 /* Build configuration list for PBXProject "SystemDSPMac" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = G00000010000000000000001;
+			productRefGroup = G00000020000000000000001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E10000010000000000000001 /* SystemDSPMac */,
+				E20000010000000000000001 /* SystemDSPMacTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		310000010000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ACFD8B5330DB8B4D00EFF078 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		320000010000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		210000010000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000010000000000000001 /* SystemDSPApp.swift in Sources */,
+				A10000020000000000000001 /* AppState.swift in Sources */,
+				A10000030000000000000001 /* MenuBarPopoverView.swift in Sources */,
+				A10000050000000000000001 /* BufferAdapter.swift in Sources */,
+				A10000060000000000000001 /* ProcessTapEngine.swift in Sources */,
+				A10000070000000000000001 /* TCCProbe.swift in Sources */,
+				A10000080000000000000001 /* DeviceMonitor.swift in Sources */,
+				A10000090000000000000001 /* PermissionsBannerView.swift in Sources */,
+				A100000A0000000000000001 /* DSPParameters.swift in Sources */,
+				A100000B0000000000000001 /* ParametricEQKernel.swift in Sources */,
+				A100000C0000000000000001 /* StereoWidthDSPKernel.swift in Sources */,
+				A10000170000000000000001 /* CrossfeedKernel.swift in Sources */,
+				A100000D0000000000000001 /* PlateReverbKernel.swift in Sources */,
+				A100000E0000000000000001 /* LimiterKernel.swift in Sources */,
+				A100000F0000000000000001 /* DSPChain.swift in Sources */,
+				A10000100000000000000001 /* AutoEQParser.swift in Sources */,
+				A10000110000000000000001 /* PresetStore.swift in Sources */,
+				A10000120000000000000001 /* DeviceProfileMatcher.swift in Sources */,
+				A10000130000000000000001 /* EQEditorView.swift in Sources */,
+				A10000140000000000000001 /* SpatialReverbView.swift in Sources */,
+				A10000150000000000000001 /* DSPStudioView.swift in Sources */,
+				A10000160000000000000001 /* EditableNumericValue.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		220000010000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A20000010000000000000001 /* SystemDSPMacTests.swift in Sources */,
+				A20000020000000000000001 /* BufferAdapterTests.swift in Sources */,
+				A20000030000000000000001 /* TCCProbeTests.swift in Sources */,
+				A20000040000000000000001 /* DSPChainTests.swift in Sources */,
+				A20000050000000000000001 /* AutoEQParserTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		410000010000000000000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E10000010000000000000001 /* SystemDSPMac */;
+			targetProxy = C10000010000000000000001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		500000010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.4;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		500000020000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.4;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		510000010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				CODE_SIGN_ENTITLEMENTS = SystemDSPMac/SystemDSPMac.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = SystemDSPMac/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = local.SystemDSPMac;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		510000020000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				CODE_SIGN_ENTITLEMENTS = SystemDSPMac/SystemDSPMac.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = SystemDSPMac/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = local.SystemDSPMac;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+		520000010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = local.SystemDSPMacTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SystemDSPMac.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/SystemDSPMac";
+			};
+			name = Debug;
+		};
+		520000020000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = local.SystemDSPMacTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SystemDSPMac.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/SystemDSPMac";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		100000010000000000000001 /* Build configuration list for PBXProject "SystemDSPMac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				500000010000000000000001 /* Debug */,
+				500000020000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		110000010000000000000001 /* Build configuration list for PBXNativeTarget "SystemDSPMac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				510000010000000000000001 /* Debug */,
+				510000020000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		120000010000000000000001 /* Build configuration list for PBXNativeTarget "SystemDSPMacTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				520000010000000000000001 /* Debug */,
+				520000020000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D10000010000000000000001 /* Project object */;
+}
