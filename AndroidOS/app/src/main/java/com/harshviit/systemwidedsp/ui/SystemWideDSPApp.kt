@@ -210,7 +210,7 @@ fun SystemWideDSPApp() {
                 sessionRegistry.setExcludedPackages(excludedPackages)
             }
         }
-        sessionMonitor.start()
+        runCatching { sessionMonitor.start() }
         engine.startMonitoringDevices { detected ->
             currentDevice = detected
             val bound = DeviceProfileMatcher.resolveBoundPreset(detected, deviceProfiles, presets)
