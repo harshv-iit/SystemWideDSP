@@ -45,8 +45,9 @@
 ## Downloads & Getting Started
 
 - **All builds:** [GitHub Releases](https://github.com/harshv-iit/SystemWideDSP/releases)
-- **macOS (`v1.0.0`):** Download `SystemDSPMac.dmg` from the [v1.0.0 release](https://github.com/harshv-iit/SystemWideDSP/releases/tag/v1.0.0), or open `MacOS/SystemDSPMac.xcodeproj` in Xcode 16+ to build from source. On first launch, approve the **System Audio Capture** prompt so the app can tap local playback. See [`MacOS/README.md`](MacOS/README.md) for the full signal chain, efficiency breakdown, and extra screenshots.
-- **Android (`v1.0.1`):** Check [GitHub Releases](https://github.com/harshv-iit/SystemWideDSP/releases) for APK builds, or open `AndroidOS/` in Android Studio to build from source. See [`AndroidOS/README.md`](AndroidOS/README.md) for emulator test instructions, unit tests, and known no-root API limits.
+- **macOS (`v1.0.1`):** Download `SystemDSPMac.dmg` from the [v1.0.1 release](https://github.com/harshv-iit/SystemWideDSP/releases/tag/MacOS-v1.0.1), or open `MacOS/SystemDSPMac.xcodeproj` in Xcode 16+ to build from source. On first launch, approve the **System Audio Capture** prompt so the app can tap local playback. See [`MacOS/README.md`](MacOS/README.md) for the full signal chain, efficiency breakdown, and extra screenshots.
+- **Android (`v1.0.1`):** Download `SystemWideDSP.apk` from the [v1.0.1 release](https://github.com/harshv-iit/SystemWideDSP/releases/tag/Android-v1.0.1), or open `AndroidOS/` in Android Studio to build from source. See [`AndroidOS/README.md`](AndroidOS/README.md) for emulator test instructions, unit tests, and known no-root API limits.
+
 
 ## Roadmap
 
